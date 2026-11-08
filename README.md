@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on the visualisation of scientific topics and lots of other silly projects
+- 🔭 I’m currently working on the design of gomoku algorithms and lots of other silly projects
 - 🌱 I’m currently learning how to use git and JavaScript
 - 📫 How to reach me: sorry  :(
 - 😄 Pronouns: he/him
